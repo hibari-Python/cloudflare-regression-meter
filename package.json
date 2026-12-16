@@ -1,0 +1,44 @@
+{
+  "name": "cloudflare-regression-meter",
+  "version": "0.1.0",
+  "description": "Measure Cloudflare binding usage and detect resource regressions before deployment.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "cf-regression": "./bin/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "bin",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hibari-Python/cloudflare-regression-meter.git"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "testing",
+    "regression",
+    "usage",
+    "quota"
+  ],
+  "devDependencies": {
+    "miniflare": "5.20261210.0"
+  }
+}
